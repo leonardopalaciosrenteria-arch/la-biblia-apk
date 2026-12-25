@@ -2,8 +2,10 @@
 
 Aplicación nativa de Android escrita en **Kotlin** para leer la Biblia **100 % sin conexión**, con fondo blanco cálido suave (`#F5F1E8`) y modo pantalla completa sin barra de estado.
 
-## Descarga
-Descarga la última versión instalable (`LaBiblia.apk`) desde la sección **[Releases](../../releases)**.
+## Descarga directa
+**[Descargar LaBiblia.apk (7.3 MB)](https://github.com/leonardopalaciosrenteria-arch/la-biblia-apk/raw/main/LaBiblia.apk)**
+
+Activa «Instalar aplicaciones de fuentes desconocidas» en tu Android (7.0+) para instalarla.
 
 ## Funciones
 - **Lectura completa sin conexión** (66 libros, 1 189 capítulos, 31 092 versículos).

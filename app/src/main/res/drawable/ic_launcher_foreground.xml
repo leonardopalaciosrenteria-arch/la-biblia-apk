@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Closed leather book cover silhouette in warm paper ivory -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:pathData="M34,26h36c4.4,0 8,3.6 8,8v40c0,4.4 -3.6,8 -8,8H34c-2.2,0 -4,-1.8 -4,-4V30c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Book spine subtle fold -->
+    <path
+        android:fillColor="#E2D6C3"
+        android:pathData="M36,26h5v56h-5z" />
+    <!-- Gold bookmark ribbon peeking bottom -->
+    <path
+        android:fillColor="#C59B5F"
+        android:pathData="M56,79v11l4.5,-3l4.5,3V79z" />
+    <!-- Subtle cross embossed in sepia -->
+    <path
+        android:fillColor="#6D4F38"
+        android:pathData="M56,39h5v28h-5z" />
+    <path
+        android:fillColor="#6D4F38"
+        android:pathData="M48,47h21v5H48z" />
+</vector>

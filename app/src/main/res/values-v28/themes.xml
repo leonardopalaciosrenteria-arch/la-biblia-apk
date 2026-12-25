@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LaBiblia" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/accent_sepia</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorPrimaryContainer">@color/accent_sepia_soft</item>
+        <item name="colorOnPrimaryContainer">@color/accent_sepia_dark</item>
+        <item name="colorSecondary">@color/accent_gold</item>
+        <item name="colorSurface">@color/paper_bg</item>
+        <item name="colorOnSurface">@color/ink_primary</item>
+        <item name="colorSurfaceVariant">@color/paper_surface</item>
+        <item name="colorOnSurfaceVariant">@color/ink_secondary</item>
+        <item name="colorOutline">@color/paper_divider</item>
+        <item name="android:windowBackground">@color/paper_bg</item>
+        <item name="android:colorBackground">@color/paper_bg</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:statusBarColor">@color/paper_bg</item>
+        <item name="android:navigationBarColor">@color/paper_nav</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">La Biblia</string>
+    <string name="nav_read">Leer</string>
+    <string name="nav_search">Buscar</string>
+    <string name="nav_saved">Guardados</string>
+    <string name="nav_plans">Planes</string>
+
+    <string name="old_testament">Antiguo Testamento</string>
+    <string name="new_testament">Nuevo Testamento</string>
+    <string name="all_books">Todo</string>
+    <string name="search_hint">Palabra, frase o cita (ej. Juan 3:16)</string>
+
+    <string name="rv_attribution_title">Traducción activa: Reina-Valera 1909 (RV-SDV)</string>
+    <string name="rv_attribution_body">Reina-Valera 1909, edición Sonido de Vida (RV-SDV), por Adrián Zax — sonidodevida.com. Licencia CC BY 4.0.</string>
+    <string name="rv_copyright_note">Nota sobre Reina-Valera 1960: esa revisión cuenta con derechos de autor de Sociedades Bíblicas Unidas, por lo que no se incluye de forma predeterminada sin licencia. Si posees un archivo JSON autorizado, puedes importarlo localmente desde aquí.</string>
+    <string name="import_json">Importar Biblia propia (.json)</string>
+    <string name="restore_default">Volver a RV-SDV (integrada)</string>
+</resources>
